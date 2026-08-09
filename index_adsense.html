@@ -1,0 +1,199 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1912471491913702"
+     crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Free Instagram Followers</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #dc2743;
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        p.subtitle {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #444;
+            font-size: 13px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus {
+            border-color: #dc2743;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #dc2743;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #b01e34;
+        }
+
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        #timer-section {
+            margin-top: 25px;
+            display: none;
+        }
+
+        .waiting-text {
+            font-size: 16px;
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .countdown {
+            font-size: 32px;
+            font-weight: bold;
+            color: #dc2743;
+            margin-bottom: 15px;
+        }
+
+        #prank-msg {
+            margin-top: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            background: #ffebee;
+            border: 1px solid #ffcdd2;
+            color: #c62828;
+            font-size: 20px;
+            font-weight: bold;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="main-card">
+        <h1>🚀 10K Free Followers</h1>
+        <p class="subtitle">Enter your Instagram URI to boost your profile instantly!</p>
+
+        <!-- Input Form -->
+        <div id="form-section">
+            <div class="input-group">
+                <label for="profile-uri">Instagram Profile URI / Username</label>
+                <input type="text" id="profile-uri" placeholder="https://instagram.com/username">
+            </div>
+            <button id="start-btn">Start</button>
+        </div>
+
+        <!-- Timer Section -->
+        <div id="timer-section">
+            <div class="waiting-text">Waiting... Please wait</div>
+            <div class="countdown" id="countdown-timer">60</div>
+            <button id="done-btn" style="display: none;">Done</button>
+        </div>
+
+        <!-- Prank Message Box -->
+        <div id="prank-msg">Chutiya Banya tum ko 🤣</div>
+    </div>
+
+    <script>
+        const startBtn = document.getElementById('start-btn');
+        const profileInput = document.getElementById('profile-uri');
+        const formSection = document.getElementById('form-section');
+        const timerSection = document.getElementById('timer-section');
+        const countdownTimer = document.getElementById('countdown-timer');
+        const doneBtn = document.getElementById('done-btn');
+        const prankMsg = document.getElementById('prank-msg');
+
+        let timeLeft = 60;
+        let timerInterval;
+
+        startBtn.addEventListener('click', () => {
+            const uriValue = profileInput.value.trim();
+
+            if (uriValue === "") {
+                alert("Pehle apna Instagram URI ya username daalo!");
+                return;
+            }
+
+            // Hide input form and show timer section
+            formSection.style.display = "none";
+            timerSection.style.display = "block";
+
+            // Start 60 seconds countdown
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                countdownTimer.innerText = timeLeft;
+
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    timerSection.querySelector('.waiting-text').style.display = "none";
+                    countdownTimer.style.display = "none";
+                    doneBtn.style.display = "block"; // Show Done button
+                }
+            }, 1000);
+        });
+
+        doneBtn.addEventListener('click', () => {
+            timerSection.style.display = "none";
+            prankMsg.style.display = "block";
+        });
+    </script>
+
+</body>
+</html>
